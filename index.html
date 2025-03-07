@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>
+      varadi farm
+    </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+     
+
+    <style>
+
+      body{
+           width: 100%;
+           height: 100vh;
+           margin-left:0px;
+
+         }
+       
+
+       .parent{
+        height: 100vh;
+        
+       }  
+      .header{
+        background-color: #FFC107;
+        display:flex;
+        justify-content: space-between;
+        align-items: center;
+      
+      }
+       
+      
+
+      .header-menu{
+        display: flex;
+        gap:30px;
+        padding-right: 100px;;
+        word-spacing: 20px;
+        margin-right: 30px;
+        
+        
+      }
+
+      .icons{
+        display: flex;
+        gap: 30px;
+        padding-right: 40px;
+        
+        font-size: 20px;
+        margin-right: 50px;
+        word-spacing: 20px;
+      }
+         
+      
+
+      .info-menu-1{
+        gap:30px;
+        color: black;
+        text-decoration: none;
+    
+        font-size: 20px;
+        font-weight: bold;
+      }
+
+      .header-logo{
+        margin:20px;
+        gap:10px;
+        padding-left: 40px;
+      }
+
+      
+      h2{
+        background:   #256932;
+        color:white;
+        height: 50px;
+        margin-bottom: 1px;
+        margin-top: 0px;
+        padding-top: 20px;
+      }
+     
+   
+       p{
+        display: inline-block;
+        margin-left: 10px;
+       }
+      
+      .f2{
+        margin-left: 50px;
+        }
+
+        .i1{
+          display: flex;
+          margin-left: 43px;
+          font-family: 'Times New Roman', Times, serif;
+          font-weight: bold;
+
+        }
+        .con{
+          width:350px;
+          align-items: center;
+          border-radius: 6px;
+          text-align:center;
+          height:350px ;
+          margin-right: 0%;
+           
+          
+        }
+        .rev{
+          color:gray;
+          height: 1px;
+          margin-top: 4px;
+          margin-left: 70px
+        }
+
+        .farm{
+          size: 16px;
+          font-weight: bold;
+          font-family: 'Times New Roman', Times, serif;
+          margin-bottom:3px;
+          margin-left: 40px
+          }
+
+          .num{
+            margin-top: 7px;
+            margin-left: 80px;
+            font-size: 14px
+          }
+          
+          .container{
+            display:grid;
+            grid-template-columns: repeat(4,1fr);
+            margin-top: 0px;
+            padding: 50px;
+           padding-left: 40px;
+           column-gap:50px;
+           padding-right: 40px;
+           cursor: pointer;
+          }
+          
+          div.grid-1{
+            width: 270px;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            
+          }
+          
+          .webpage{
+            gap:10px;
+          }
+
+          .customers{
+            font-size: 50px;
+            font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            margin-top: 80px;
+            margin-left: 50px;
+          }
+          
+          .sellers{
+            margin-left: 40px;
+          } 
+          .view-all-button {
+    background-color: #FFC107;
+    color: black;
+    padding: 17px 19px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    margin-left: 928px;
+  } 
+          
+        .view-all-button:hover{
+        background-color: #FFD54f;
+        text-decoration: underline;
+       
+       }  
+       .view-all-button .arrow-circle {
+    display: inline-block;
+    width: 18px;
+    height: 19px;
+    line-height: 16px;
+    text-align: center;
+    border-radius: 50%;
+    background-color: #0000001A;
+    margin-left: 10px;
+    margin-top: 2px;
+  }  
+  .view-all-button .arrow-circle:hover{
+    background-color: black;
+    color: white;
+  }
+           
+  .view-all-products{
+    background-color: #FFC107;
+    border-radius: 30px;
+    width:250px;
+    height:50px;
+    border:1px solid#FFC107;
+    font-size: 18px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    
+    margin-left: 600px;
+    padding: 20px;
+    padding-bottom: 40px;
+  }
+     .button{
+     margin-top: 20px;
+     margin-bottom: 90px;
+     }
+      .collections{
+        width:300px;
+        height:300px;
+        display: grid;
+        grid-template-columns: repeat(4,4fr);
+        column-gap: 40px;
+        padding-left: 50px;
+        padding-right: 50px;
+       
+      } 
+      .collection-desc  {
+        
+       
+        background-color: #256932;
+        height: 680px;
+       
+      }
+    
+       .category{
+        color:white;
+        margin-top: 20px;
+        margin-bottom: 50px;
+       margin-left: 50px;
+       }
+       
+        
+       
+       .explore{
+        color: white;
+        font-size: 40px;
+        font-family: sans-serif;
+        font-weight: bolder;
+        margin-left: 50px;
+        padding-top: 50px;
+       
+       
+       }
+      .pictures{
+        border-radius: 10px;
+       
+      }
+      
+      .view-All-Collections{
+    background-color: #FFC107;
+    border-radius: 30px;
+    width:250px;
+    height:50px;
+    border:1px solid#FFC107;
+    font-size: 18px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    margin-top: 70px;
+    margin-bottom: 40px;
+    margin-left: 600px;
+    padding: 20px;
+    padding-bottom: 40px;
+  }
+
+  .images3{
+    display: grid;
+    grid-template-columns: repeat(2,2fr);
+    
+  }
+   
+  .samples{
+    margin-top: 100px;
+    margin-left: 50px;
+    
+  }
+  .sample{
+    margin-top: 20px;
+    
+    
+  }
+  .sample2{
+    margin-top: 100px;
+    margin-left: 20px;
+  }
+  .image1{
+    border-radius: 20px;
+  }
+  .image2{
+    border-radius: 20px;
+  }
+  .image3{
+    border-radius: 20px;
+  }
+  .shipping-desc{
+    background-color: #256932;
+    margin-top: 70px;
+    padding:40px;
+    color:white;
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+  }
+ 
+ .didyou {
+  display: flex;
+  margin-top: 100px;
+ }
+ .description{
+  font-size: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  margin-left: 240px;
+ }
+ 
+ .know1{
+  margin-left: 80px;
+  
+ }
+ .know2{
+  margin-left: 100px;
+
+ }
+ .divisions{
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+ }
+ .percentage{
+  padding-left:170px;
+  font-size: 230px;
+  
+ }
+ .meals{
+  font-size: 30px;
+  margin-top: 20px;
+  margin-left: 40px;
+ 
+ }
+ .bag{
+  margin-left: 50px;
+ }
+.bag-desc{
+  display: flex;
+}
+.cart-desc{
+   margin-left: 40px;
+}
+.cart{
+  font-size: 50px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  
+}
+.price{
+ font-size: 20px;
+ margin-top: 30px; 
+ margin-bottom: 20px;
+}.quantity{
+  font-size: 20px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+
+}
+.addtocart{
+  background-color: #256932;
+  font-size: 20px;
+  color:white;
+  border-radius: 30px;
+  margin-top: 40px;
+  padding:20px;
+  width:500px
+}
+.video{
+ margin-left: 50px;
+ border-radius: 40px;
+ cursor: pointer;
+}
+.video-desc{
+  display:flex;
+  margin-top: 40px;
+  
+}
+.about{
+ background-color: #FFC107;
+  text-align: center;
+  padding:80px;
+  width:600px;
+  margin-left: 30px;
+  border-radius:20px;
+  margin-right: 30px;
+  
+}
+.a1{
+  font-size: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  
+}
+.para{
+  margin-top: 10px;
+}
+.review-desc{
+  margin-top: 100px;
+  
+}
+.test{
+  font-size: 50px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  margin-left: 50px;
+  
+}.review1,.review2,.review3{
+  margin-top: 45px;
+  margin-left: 10px;
+  border-radius: 25px;
+  background-color: rgba(128, 128, 128, 0.103);
+  width:500px;
+  
+}
+.stars{
+  color: #FFC107;
+  padding:30px;
+  
+}
+.g1,.name,.compli,.g2,.g3{
+  margin-left: 30px;
+  margin-bottom: 20px;
+  
+}
+.name{
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+}
+.reviews{
+  display: flex;
+  margin-left: 40px;
+  column-gap: 15px;
+  margin-right:40px ;
+}
+.faq-desc{
+  background-color: #256932;
+  display: flex;
+  height: 500px;
+}
+.faq{
+padding: 70px;
+color: white;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 40px;
+font-weight: bold;
+padding-left: 40px;
+padding-bottom: 10px;
+
+}
+.text{
+  color:white;
+  padding-top: 10px;
+  padding-left: 40px;
+  font-size: 17px;
+}
+.queries{
+  background-color: #FFC107;
+  border:1px solid  #FFC107;
+  border-radius: 20px;
+  height:350px;
+  margin-left: 100px;
+ margin-top: 70px;
+
+}
+.query1,.query2,.query3{
+  margin-top: 40px;
+  margin-left: 30px;
+  margin-bottom: 40px;
+  font-size: 20px;
+  width:600px
+}
+.instavideos{
+  display: flex;
+  
+  margin-left: 60px;
+  gap:8px;
+
+}
+
+.insta{
+  margin-top:  50px;
+  font-size:40px ;
+  text-align: center;
+  margin-bottom: 30px;
+}
+.customer-desc{
+  display: flex;
+  background-color: #FFC107;
+  margin-top: 100px;
+}
+.customer,.phone{
+  margin-top:40px ;
+  font-size: 18px;
+  font-weight: bold;
+  margin-left: 30px;
+}
+.refund,.contact{
+  font-size: 17px;
+  color:rgb(128, 128, 128) ;
+  padding:10px;
+  margin-left: 20px;
+  line-height: 30px;
+}
+.contact-info{
+  margin-left: 30px;
+}
+.phone{
+  margin-left: 30px;
+  
+}
+.contact{
+  padding:10px;
+  margin-left: 20px;
+}
+.instagram{
+ padding-left: 10px;
+}
+
+ </style>
+  </head>
+
+  <body>
+    <div class="nav">
+      <h2><marquee >Over 55,169+Happy Customers & Counting</marquee></h2>
+     </div>
+     
+    
+      
+         <div class="header">
+               
+              <div class="header-logo">
+                <img src="//vaaradhifarms.com/cdn/shop/files/Asset_1_2x_399eef15-89ca-42cd-ac92-8f75b5e60552.png?v=1685440038&amp;width=1330" alt="" srcset="//vaaradhifarms.com/cdn/shop/files/Asset_1_2x_399eef15-89ca-42cd-ac92-8f75b5e60552.png?v=1685440038&amp;width=300 300w, //vaaradhifarms.com/cdn/shop/files/Asset_1_2x_399eef15-89ca-42cd-ac92-8f75b5e60552.png?v=1685440038&amp;width=450 450w" width="120" height="100" sizes="150px" >
+              </div>
+                
+              <div class="header-menu">
+                <a href="#" class="info-menu-1">Home</a>
+               
+                <a href="#" class="info-menu-1">
+                  
+                <select style="background-color: #FFC107;
+                               
+                               border-color: #FFC107;
+                               font-size: 20px"> 
+                                
+                  <option value="" class="info-menu-1"><div class="ingre">View Collections</div></option></a>
+                
+                    <option value="Honey">Honey</option>
+                    <option value="ghee">Ghee</option>
+                    <option value="Honey">Pickles</option>
+                    <option value="Seeds">Seeds</option>
+                    <option value="Sweets & Snacks">Sweets & Snacks</option>
+                    <option value="Sweetner & Salts">Sweetner & Salts</option>
+                    <option value="Cereals">Cereals</option>
+                    <option value="Millets">Millets</option>
+                    <option value="Oils">Oils</option>
+                    <option value="Pulses">Pulses</option>
+                    <option value="Rice">Rice</option>
+                  </select>
+                <a href="#" class="info-menu-1">ShopAll</a>
+                <a href="#" class="info-menu-1">FAQ</a>
+                <a href="#" class="info-menu-1">TrackYourOrder</a>
+                <a href="#" class="info-menu-1">ContactUs</a>
+               </div>
+                
+
+                 <div class="icons">
+                  <i class="fa fa-search "></i>
+                  <i class="fa fa-user"></i>
+                  <i class="fa fa-shopping-basket"></i>
+                </div>
+               
+              </div>
+
+              
+              <div class="image">
+               <img src="https://vaaradhifarms.com/cdn/shop/files/varadhi_farms_ghee_-v1_-_web_final.jpg?v=1733085382&width=1520">
+               </div>
+                
+
+              <div class="shop-dec">
+                <div class="customers">
+                  Shop Our Customers Favorite
+                 </div>
+               <div class="decription">
+                <div class="dec1" style="margin-left: 50px;">
+                  These are Our Best Sellers You'll Fall in 
+                  Love With Too
+                  <button class="view-all-button" >View All
+                    <span class="arrow-circle">></span>
+                </button>
+              </div>
+
+              </div>
+               
+                
+                  
+                </div>
+              </div>
+               </div>
+                
+               
+                  
+              
+               
+          <div class="container">
+                
+              <div class="grid-1">
+                <img src="Honey2.jpg" class="con" >
+                <p class="farm" style="margin-left: 10px">
+                          Farm Fresh Raw Natural Honey</p><br>
+                          <p class="rev" style="margin-left: 60px" >From Rs. 475.00</p><br>
+                          <p class="num" style="margin-left: 65px">2119 reviews <i class="fa fa-star" style="color:rgb(247, 211, 10);
+                                                                            font-size:0.9em"></i></p>
+              </div>
+              
+
+              <div class="grid-1">
+                <img src="https://vaaradhifarms.com/cdn/shop/files/Ghee_HighRes.jpg?v=1698928244&width=400" class="con">
+                <p class="farm">
+                          A2 Desi Cow Cultured Ghee</p><br>
+                          <p  class="rev" style="margin-left: 30px;color:red" >From Rs. 925.00 Rs. 1,000.00</p><br>
+                          <p class="num">615 reviews <i class="fa fa-star" style="color:rgb(247, 211, 10);
+                                                                            font-size:0.9em"></i></p>
+              </div>
+               
+
+              
+              <div class="grid-1">
+                <img  src="https://vaaradhifarms.com/cdn/shop/files/WhatsAppImage2024-04-26at1.21.52AM.jpg?v=1714074796&width=500 " class="con" style="height: 350px">
+                <p class="farm">
+                          Wild Raw Forest Honey</p><br>
+                          <p class="rev" >From Rs. 575.00</p><br>
+                          <p class="num">505 reviews <i class="fa fa-star" style="color:rgb(247, 211, 10);
+                                                                            font-size:0.9em"></i></p>
+              </div>
+
+              <div class="grid-1">
+                <img src="https://vaaradhifarms.com/cdn/shop/files/Adityark_a_bag_of_a_tan_colored_product_filled_with_turmeric_ki_30bdb482-db0c-4404-8b6c-cb59bec40502.png?v=1685016262&width=500" class="con">
+                <p class="farm">
+                          Unprocessed Natural Turmeric</p><br>
+                          <p class="rev" >From Rs. 199.00</p><br>
+                          <p class="num">341 reviews <i class="fa fa-star" style="color:rgb(247, 211, 10);
+                                                                            font-size:0.9em"></i></p>
+              </div>
+
+              <div class="grid-1">
+                <img src="https://vaaradhifarms.com/cdn/shop/files/image_519177bc-9938-4cfb-b9ad-8b723ca31af2.png?v=1689100808&width=500" class="con">
+                <p class="farm">
+                          Natural Red Chilli Powder</p><br>
+                          <p class="rev" >From Rs. 220.00</p><br>
+                          <p class="num">121 reviews <i class="fa fa-star" style="color:rgb(247, 211, 10);
+                                                                            font-size:0.9em"></i></p>
+              </div>
+
+              <div class="grid-1">
+                <img src="https://vaaradhifarms.com/cdn/shop/files/vaaradhi_farms.jpg?v=1733113339&width=800" class="con">
+                <p class="farm" style="margin-left: 7px">Moisturizing Bee Wax Lip Balm Strawberry</p><br>
+                          <p class="rev" >From Rs. 249.00</p><br>
+                          <p class="num">93 reviews <i class="fa fa-star" style="color:rgb(247, 211, 10);
+                                                                            font-size:0.9em"></i></p>
+              </div>
+
+              <div class="grid-1">
+                <img src="https://vaaradhifarms.com/cdn/shop/files/WhatsAppImage2024-03-26at7.23.32PM.jpg?v=1711461650&width=500" class="con">
+                <p class="farm" style="margin-left: 70px">small bee forest honey</p><br>
+                          <p class="rev" style="margin-left: 100px" >Rs. 1,249.00</p><br>
+                          <p class="num" style="margin-left: 101px">74 reviews <i class="fa fa-star" style="color:rgb(247, 211, 10);
+                                                                            font-size:0.9em"></i></p>
+              </div>
+               
+              <div class="grid-1">
+                <img src="https://vaaradhifarms.com/cdn/shop/files/WhatsApp_Image_2024-09-24_at_11.20.47_PM.jpg?v=1727416947&width=500 " class="con" style="height: 350px">
+                <p class="farm" style="margin-left: 80px">
+                          Laksman phal Juice</p><br>
+                          <p class="rev" style="margin-left: 100px">Rs. 780.00</p><br>
+                          <p class="num" style="margin-left: 90px">125 reviews <i class="fa fa-star" style="color:rgb(247, 211, 10);
+                                                                            font-size:0.9em"></i></p>
+              </div>
+
+              <div class="grid-1">
+                <img src="https://vaaradhifarms.com/cdn/shop/files/tor.hov_pile_of_dry_saffron_threads_fills_up_frame_pleasing_mac_214b13c2-e76a-43f8-bc20-93d017b80b1e.png?v=1705982784&width=500" class="con" style="height: 350px">
+                <p class="farm" style="margin-left: 10px">
+                          Authentic kashmir Saffron 1gm</p><br>
+                          <p class="rev" style="margin-left: 90px">Rs. 780.00</p><br>
+                          <p class="num" style="margin-left: 80px">125 reviews <i class="fa fa-star" style="color:rgb(247, 211, 10);
+                                                                            font-size:0.9em"></i></p>
+              </div>
+
+              <div class="grid-1">
+                <img src="https://vaaradhifarms.com/cdn/shop/files/deepixelstudios_wild_turmeric_powder_in_a_pouch_1080x1080_a5f1c16c-5f91-4fc1-b586-b6b292eb5c21.png?v=1714064248&width=500" class="con" style="height: 350px">
+                <p class="farm" style="margin-left: 40px">
+                          Forest Turmeric Powder</p><br>
+                          <p class="rev" style="margin-left: 100px">Rs. 300.00</p><br>
+                          <p class="num" style="margin-left: 90px">18 reviews <i class="fa fa-star" style="color:rgb(247, 211, 10);
+                                                                            font-size:0.9em"></i></p>
+              </div>
+
+              <div class="grid-1">
+                <img src="https://vaaradhifarms.com/cdn/shop/files/V_Mockup.jpg?v=1738305901&width=500" class="con" style="height: 350px">
+                <p class="farm" style="margin-left: 10px">
+                          Bee Wax Lip Balm Chocolate and Vanilla</p><br>
+                          <p class="rev" style="margin-left: 100px">Rs. 249.00</p><br>
+                          <p class="num" style="margin-left: 90px">24 reviews <i class="fa fa-star" style="color:rgb(247, 211, 10);
+                                                                            font-size:0.9em"></i></p>
+              </div>
+
+              <div class="grid-1">
+                <img src="https://vaaradhifarms.com/cdn/shop/files/ecommified_red_tomato_pickle_paste_soaking_in_oil_in_a_white_bo_c71296a6-5057-4889-91bb-ef92c5b4b189.webp?v=1718338434&width=500" class="con" style="height: 350px">
+                <p class="farm" style="margin-left: 60px">
+                          Tomato Pickle</p><br>
+                          <p class="rev" style="margin-left: 70px">Rs. 245.00</p><br>
+                          <p class="num" style="margin-left: 60px">28 reviews <i class="fa fa-star" style="color:rgb(247, 211, 10);
+                                                                            font-size:0.9em"></i></p>
+              </div>
+
+              <div class="grid-1">
+                <img src="https://vaaradhifarms.com/cdn/shop/files/ecommified_dark_red_pickle_paste_soaking_in_oil_in_a_white_bowl_eef36501-a599-44f3-88c4-743bedafae43.webp?v=1717776675&width=500" class="con" style="height: 350px">
+                <p class="farm" style="margin-left: 40px">
+                          Gongura Pickle</p><br>
+                          <p class="rev" style="margin-left: 100px">Rs. 245.00</p><br>
+                          <p class="num" style="margin-left: 90px">24 reviews <i class="fa fa-star" style="color:rgb(247, 211, 10);
+                                                                            font-size:0.9em"></i></p>
+              </div>
+
+              <div class="grid-1">
+                <img src="https://vaaradhifarms.com/cdn/shop/files/Adityark_a_medium_tall_glass_jar_with_a_normal_black_lid_the_ja_ba41b589-5389-4c39-b8e0-c3480a91a5ce.png?v=1685025223&width=500" class="con" style="height: 350px"><br>
+                <p class="farm" style="margin-left: 90px">
+                          Bee Pollen</p><br>
+                          <p class="rev" style="margin-left: 80px">From Rs. 499.00</p><br>
+                          <p class="num" style="margin-left: 90px">37 reviews <i class="fa fa-star" style="color:rgb(247, 211, 10);
+                                                                            font-size:0.9em"></i></p>
+              </div>
+
+              
+              <div class="grid-1">
+                <img src="https://vaaradhifarms.com/cdn/shop/files/42bellampowder.png?v=1730945058&width=500" class="con" style="height: 350px">
+                <p class="farm" style="margin-left: 70px">
+                          jaggery Powder</p><br>
+                          <p class="rev" style="margin-left: 100px">Rs. 160.00</p><br>
+                          <p class="num" style="margin-left: 90px">17 reviews <i class="fa fa-star" style="color:rgb(247, 211, 10);
+                                                                            font-size:0.9em"></i></p>
+              </div>
+
+              <div class="grid-1">
+                <img src="https://vaaradhifarms.com/cdn/shop/files/ecommified_brown_mango_pickle_in_a_bowl_front_angle_kitchen_bac_1ef99a2f-2733-4f99-bbf3-7c14cbc7dcd5.webp?v=1717774635&width=500" class="con" style="height: 350px">
+                <p class="farm" style="margin-left: 70px">
+                          Mango Pickle</p><br>
+                          <p class="rev" style="margin-left: 100px">Rs. 245.00</p><br>
+                          <p class="num" style="margin-left: 90px">20 reviews <i class="fa fa-star" style="color:rgb(247, 211, 10);
+                                                                            font-size:0.9em"></i></p>
+              </div>
+
+              <div class="grid-1">
+                <img src="https://vaaradhifarms.com/cdn/shop/files/ecommified_black_pickle_paste_soaking_in_oil_in_a_white_bowl_fr_ef09eb14-ea5c-400d-bceb-29779d7b725e.webp?v=1717780032&width=500" class="con" style="height: 350px">
+                <p class="farm" style="margin-left: 70px">
+                          Karivepaku Pickle</p><br>
+                          <p class="rev" style="margin-left: 100px">Rs. 245.00</p><br>
+                          <p class="num" style="margin-left: 90px">19 reviews <i class="fa fa-star" style="color:rgb(247, 211, 10);
+                                                                            font-size:0.9em"></i></p>
+              </div>
+
+              <div class="grid-1">
+                <img src="https://vaaradhifarms.com/cdn/shop/files/6Jaggery.png?v=1730907747&width=500" class="con" style="height: 350px">
+                <p class="farm" style="margin-left: 70px">
+                         Jaggery Bar</p><br>
+                          <p class="rev" style="margin-left: 100px">Rs. 150.00</p><br>
+                          <p class="num" style="margin-left: 90px">8 reviews <i class="fa fa-star" style="color:rgb(247, 211, 10);
+                                                                            font-size:0.9em"></i></p>
+              </div>
+
+              <div class="grid-1">
+                <img src="https://vaaradhifarms.com/cdn/shop/files/ecommified_grated_dry_red_chilli_pickle_paste_in_a_white_bowl_f_6f4c1b1e-be34-4f0a-83d9-6fcde5168731.webp?v=1717779798&width=500" class="con" style="height: 350px">
+                <p class="farm" style="margin-left: 70px">
+                         Pandu mirchi pickle</p><br>
+                          <p class="rev" style="margin-left: 100px">Rs. 245.00</p><br>
+                          <p class="num" style="margin-left: 90px">9 reviews <i class="fa fa-star" style="color:rgb(247, 211, 10);
+                                                                            font-size:0.9em"></i></p>
+              </div>
+
+              <div class="grid-1">
+                <img src="https://vaaradhifarms.com/cdn/shop/files/15.png?v=1731327987&width=500" class="con" style="height: 350px">
+                <p class="farm" style="margin-left: 70px">
+                         Korra Chekkalu</p><br>
+                          <p class="rev" style="margin-left: 100px">Rs. 140.00</p><br>
+                          <p class="num" style="margin-left: 90px">5 reviews <i class="fa fa-star" style="color:rgb(247, 211, 10);
+                                                                            font-size:0.9em"></i></p>
+              </div>
+              
+
+              <div class="grid-1">
+                <img src="https://vaaradhifarms.com/cdn/shop/files/lgxiwva8_4b0ddc7f-5823-427d-a49c-109a18bda05d.png?v=1731351510&width=400" class="con" style="height: 350px">
+                <p class="farm" style="margin-left: 70px">
+                        Kobbari Laddu</p><br>
+                          <p class="rev" style="margin-left: 100px">Rs. 180.00</p><br>
+                          <p class="num" style="margin-left: 90px">14 reviews <i class="fa fa-star" style="color:rgb(247, 211, 10);
+                                                                            font-size:0.9em"></i></p>
+              </div>
+
+              <div class="grid-1">
+                <img src="https://vaaradhifarms.com/cdn/shop/files/ecommified_red_lime_pickle_paste_in_a_white_bowl_table_backgrou_4f4a3c66-7924-44b2-8a54-f244a09c2cd3.webp?v=1717780772&width=500" class="con" style="height: 350px">
+                <p class="farm" style="margin-left: 70px">
+                        Lemon Pickle</p><br>
+                          <p class="rev" style="margin-left: 100px">Rs. 225.00</p><br>
+                          <p class="num" style="margin-left: 90px">10 reviews <i class="fa fa-star" style="color:rgb(247, 211, 10);
+                                                                            font-size:0.9em"></i></p>
+              </div>
+              
+
+              <div class="grid-1">
+                <img src="https://vaaradhifarms.com/cdn/shop/files/4.png?v=1731322032&width=500" class="con" style="height: 350px">
+                <p class="farm" style="margin-left: 70px">
+                        Korra Murukulu</p><br>
+                          <p class="rev" style="margin-left: 100px">Rs. 165.00</p><br>
+                          <p class="num" style="margin-left: 90px">3 reviews <i class="fa fa-star" style="color:rgb(247, 211, 10);
+                                                                            font-size:0.9em"></i></p>
+              </div>
+
+              <div class="grid-1">
+                <img src="https://vaaradhifarms.com/cdn/shop/files/nazmul1988_cashew_nuts_86146f47-1350-4b10-9605-3a13465811c4.png?v=1714074548&width=500" class="con" style="height: 350px">
+                <p class="farm" style="margin-left: 70px">
+                        Hand Pound cashews</p><br>
+                          <p class="rev" style="margin-left: 100px">Rs. 899.00</p><br>
+                          <p class="num" style="margin-left: 90px">20 reviews <i class="fa fa-star" style="color:rgb(247, 211, 10);
+                                                                            font-size:0.9em"></i></p>
+              </div>
+           
+
+          </div>
+            <div class="button">
+            <button class="view-all-products" >View All products
+            </div>
+            
+            <div class="collection-desc" style="width:auto">
+              <div class="explore">
+                Explore our collections
+              </div>
+              <div class="category">
+                Find Your favourite From Our Wide Range of Categories
+              </div>
+              <div class="collections">
+                <div class="pic-1">
+                 <img src="https://vaaradhifarms.com/cdn/shop/files/vaaradhi_farms.jpg?v=1733113339&width=500" class="pictures" height="320px" width="320px">
+                </div>
+                <div class="pic-1">
+                  <img src="https://vaaradhifarms.com/cdn/shop/files/ecommified_Front-facing_close-up_eye-level_shot_of_a_plain_flat_22ecbd0e-a868-400f-851a-1b171609766c.png?v=1732686759&width=500" class="pictures" height="320px" width="320px">
+                </div>
+                <div class="pic-1">
+                  <img src="https://vaaradhifarms.com/cdn/shop/files/pickle_collection_image_-_v1.png?v=1732697129&width=500" class="pictures" height="320px" width="320px">
+                </div>
+                <div class="pic-1">
+                  <img src="https://vaaradhifarms.com/cdn/shop/files/sweet_and_snacks.jpg?v=1732699427&width=500" class="pictures" height="320px" width="320px">
+                </div>
+              </div>
+              <div class="button2">
+                <button class="view-All-Collections" >View All Collections
+                </div>
+            </div>
+            
+            <div class="images3">
+              <div class="samples">
+             <img src="https://vaaradhifarms.com/cdn/shop/files/sweetner_and_salts_collection_image_varadhi_farms.jpg?v=1733114639&width=1000" class="image1" style="width:700px" height="350px">
+             <div class="sample">
+              <img src="https://vaaradhifarms.com/cdn/shop/files/seeds_collection_image_varadhi_farms-1.jpg?v=1733116981&width=1000" class="image3" style="width:700px" height="350px">
+             </div>
+            </div class="samples">
+
+            <div class="sample2">
+             <img src="https://vaaradhifarms.com/cdn/shop/files/Varadhi_farms_v1_oil_section_image-3.jpg?v=1733085809&width=800" class="image2" style="width:700px" height="725px">
+            </div >
+            </div>
+            <div class="shipping-desc">
+              <div class="shipping">
+              <marquee directionn="right">Free Shipping On Orders Above 999</marquee>
+            </div>
+            </div>
+            <div class="didyou">
+              <div class="know1">
+                <img src="know1.png" style="width:300px; height:430px">
+              </div>
+              <div class="combination">
+              <div class="description">
+                Did You Know?
+              </div>
+              <div class="divisions">
+                <div class="percentage">90%</div>
+                <div class="meals">of Honey and Ghee's use is to Enhance Meals.</div>
+              </div>
+            </div>
+              <div class="know2">
+                <img src="know.jpg" style="width:300px">
+              </div>
+            </div>
+           <div class="bag-desc">
+            <div class="bag">
+              <img src="bag.png" style="width:550px; height:550px"> 
+            </div>
+              <div class="cart-desc">
+              <div class="cart">
+                Product
+              </div>
+              <div class="price">
+                Rs.40.00
+              </div><hr style="width:410px;background-color: rgba(158, 158, 158, 0);margin-left:0px" >
+              <div class="quantity">
+                Quantity
+              </div>
+            
+              <div class="quantity-selector">
+               <button type="button">-</button>
+               <button type="button"><span>0</span></button>
+               <button type="button">+</button>
+              </div>
+            
+              <div class="addtocart">
+                Add to cart
+              </div>
+            </div>
+           
+           </div>
+           <div class="video-desc">
+            <div class="video">
+             <img src="video.png" style="width:700px" >
+            </div>
+            <div class="about">
+             <div class="a1"> About Us</div>
+              <div class="para"><p>Welcome to Vaaradhi Farms! I am Nethra and I am extremely passionate <br>about healthy living and sustainable food practices.</p>
+              <p>I am committed to making a positive impact on the world through our <br>business.</p>
+              <p>Thank you for choosing our organic food products, and I look forward to <br>serving you soon.</p>
+            </div>
+             
+            </div>
+          </div>
+          <div class="review-desc">
+            <div class="test">
+              Testimonials
+            </div>
+          </div>
+          <div class="reviews">
+            <div class="review1">
+              <div class="stars"><i class="fa fa-star"></i>  <i class="fa fa-star"></i>  <i class="fa fa-star"></i>  <i class="fa fa-star"></i>  <i class="fa fa-star"></i><br></div>
+             <div class="g1">Ghee</div>
+             <div class="name">Venkateswara Rao</div>
+              <div class="compli">Cow Ghee, It's really good. When the quality is not<br> compromised price wouldn't be an issue.
+              </div>
+            </div>
+            <div class="review2">
+              <div class="stars"><i class="fa fa-star"></i>  <i class="fa fa-star"></i>  <i class="fa fa-star"></i>  <i class="fa fa-star"></i>  <i class="fa fa-star"></i><br></div>
+             <div class="g2">Natural Honey</div>
+             <div class="name">B.B.</div>
+              <div class="compli">I just got your natural honey n turmeric feels good to buy<br>organic n original products.
+              </div>
+             </div>
+            <div class="review3">
+              <div class="stars"><i class="fa fa-star"></i>  <i class="fa fa-star"></i>  <i class="fa fa-star"></i>  <i class="fa fa-star"></i>  <i class="fa fa-star"></i><br>
+              </div>
+             <div class="g3">Honey And Turmeric</div>
+             <div class="name">Sri kavya</div>
+              <div class="compli">My experience with vaaradhi Farm's turmeric and honey has<br>been consistently positive.
+              </div>
+             </div>
+             </div> 
+           <div class="faq-desc">
+            <div class="f1">
+            <div class="faq">FAQ</div>
+            <div class="text">Check out the most common questions our customers asked and if you Still have questions,<br> Contact our customer support.</div>
+          </div>
+            <div class="queries">
+              <div class="query1">
+               How much time does it take for shipping?
+               <select style="background-color: #FFC107"></option>
+               </select>
+              </div><hr>
+              <div class="query2">
+                Did you accept returns and refunds?
+                <select style="background-color: #FFC107">
+                 <option value=""></option>
+                </select >
+               </div><hr>
+               <div class="query3">
+                What payment gateways do you accept?
+                <select style="background-color: #FFC107">
+                <option value="" ></option>
+                </select>
+               </div>
+            </div>
+           </div>
+           <div class="insta-desc">
+            <div class="insta">
+              Follow Us On Instagram
+            </div>
+            <div class="instavideos">
+              <div class="insta1">
+                <img src="https://scontent.cdninstagram.com/v/t51.71878-15/482332065_945975594362518_3425066518788742052_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&ccb=1-7&_nc_sid=18de74&_nc_ohc=yUERryaPOz4Q7kNvgHWYSE6&_nc_oc=Adhc9-zn0F1WOd1W6QTkhwSoSH7aGscIaqmx7G92e_yWeOr0xdO1hBJLQ8NAT0fdfPc&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=A274wQkGzZNscQDFc0lFZ6S&oh=00_AYBCkSFpC6v-F1mQZ4CQDU3aP1_Hv9_u5R7UC8uWwkHNKw&oe=67CF9F34" style="height:400px">
+              </div>
+              <div class="insta1">
+                <img src="https://scontent.cdninstagram.com/v/t51.71878-15/482283387_1874522630009387_5064335285171340432_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&ccb=1-7&_nc_sid=18de74&_nc_ohc=JULD-uOhUhUQ7kNvgE59Vzg&_nc_oc=Adh6aYT7t5fx9OnztO80KrffqR6YCq2cVXYDYoG-VQCLOoE9BEDfb2E8iG0wErT8-Qs&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=AX5N4MuUipa0WNSxBw-j9Pv&oh=00_AYC4swzLcLn1t6cMEb6fh89m0oisdJAcfVzpEermbNfD6g&oe=67CF81A4" style="height:400px">
+              </div>
+              <div class="insta1">
+                <img src="https://scontent.cdninstagram.com/v/t51.71878-15/481606470_3894618637452773_3960611602756707781_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&ccb=1-7&_nc_sid=18de74&_nc_ohc=Kq09nyQzWqQQ7kNvgE1KI9Y&_nc_oc=AdjXhIBrTMGLVi61dmioWLYJ2z3zp2EyDl2Fg0q3l8m0zYljpVeCre_k7keqiNlY4Kw&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=AX5N4MuUipa0WNSxBw-j9Pv&oh=00_AYBKU5eYdVCtV4foFlX_DZcQOO5TXXOs6hORr6C6n9FffA&oe=67CF780D"style="height:400px">
+              </div>
+              <div class="insta1">
+                <img src="https://scontent.cdninstagram.com/v/t51.75761-15/481834296_17942624726956143_1635565805335207347_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&ccb=1-7&_nc_sid=18de74&_nc_ohc=1DCHd9ZGJd0Q7kNvgHnjD5P&_nc_oc=AdjGOgJRj2zN9p1Zn0pxGidDGFYOSatX9txR6Qx3QiQHBhTbsEaklnz5raY8FAUTPew&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=A274wQkGzZNscQDFc0lFZ6S&oh=00_AYACJqm3EGR_Qg9-GYxiQ8OQ5Qd0yb0VLMioR-i2HZaZ1g&oe=67CF97A7"style="height:400px">
+              </div>
+              <div class="insta1">
+                <img src="https://scontent.cdninstagram.com/v/t51.71878-15/476429183_1986059218557536_6456005841124725673_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&ccb=1-7&_nc_sid=18de74&_nc_ohc=BZ5l3IX1fYAQ7kNvgGQqNrR&_nc_oc=AdgPfmZJMLppaBbNnQpxgnuQASrEh0oRQBCh3HERfNkbNwHV1-8xTf1w4zAMLwLecqo&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=A274wQkGzZNscQDFc0lFZ6S&oh=00_AYDp4N6yJJ626emZswtXFioTlqottxrXpdW6u_0NtAnetA&oe=67CF91AB"style="height:400px">
+              </div>
+              <div class="insta1">
+                <img src="https://scontent.cdninstagram.com/v/t51.71878-15/476512913_8407852675984914_2409031279706960272_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&ccb=1-7&_nc_sid=18de74&_nc_ohc=-bJ6873SfWcQ7kNvgGKodYA&_nc_oc=AdgwGHOXDivrWaX2VS7Pud5HxxiY-4gSkDiqQz6cEB70EJ-G8F3YwQVeyCtY_nHIv6c&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=A274wQkGzZNscQDFc0lFZ6S&oh=00_AYALI-XDZ3d3MfZBeQLgDhws3Ew3_ucScvBIr-TWVjzI4w&oe=67CFA9B0"style="height:400px">
+              </div>
+              
+            </div>
+           </div>
+           <div class="customer-desc">
+            <div class="client">
+            <div class="customer">Customer Care</div>
+              
+            <div class="refund">FAQ
+Shipping Policy<br>
+Refund Policy<br>
+Cancellation Policy<br>
+Privacy Policy<br>
+Terms of Service<br>
+Contact Information<br>
+Wild forest honey certificate<br>
+Dark Forest Honey Certificate<br>
+</div>  
+</div>
+
+
+            
+            <div class="contact-info">
+              <div class="phone">Contact Info</div>
+            
+             <div class="contact">
+              Trade Name : VAARADHI FARMS PRIVATE LIMITED<br>
+
+Email Support : vaaradhifarms@gmail.com<br>
+
+Customer Care Number :<br>
+
++91 89770 21193<br>
+
++91 89770 21197<br>
+
+Customer Support Timings : 10:30am to 6:30pm<br>
+
+Address : Manikonda, Hyderabad, Telangana , Pin - 500089<br>
+
+FSSAI : 23623028001252<br>
+
+Legal Name : VAARADHI FARMS PRIVATE LIMITED<br>
+
+Registered Address: Building No./Flat No.: Sy. No. 81,Plot No-161,Sector-1-Block-2<br>
+Name Of Premises/Building: Alkapur Township<br>
+Road/Street: Road No.25<br>
+Locality/Sub Locality: Neknampur<br>
+City/Town/Village: Hyderabad<br>
+District: Rangareddy<br>
+State: Telangana<br>
+PIN Code: 500089<br>
+        
+            </div>
+           
+           </div>
+          
+          </div>
+          </div>
+         
+  </body>
+</html>
